@@ -1,1 +1,2 @@
-My_First_Git_Project
+# My First Git Project
+# My Awesome Project
