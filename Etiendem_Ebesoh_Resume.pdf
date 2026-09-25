@@ -1,0 +1,1019 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Length 7158 >>
+stream
+0.12 0.22 0.39 rg
+BT
+/F2 20 Tf
+1 0 0 1 227.1 730.0 Tm
+(Etiendem Ebesoh) Tj
+ET
+0.2 0.2 0.2 rg
+BT
+/F1 9 Tf
+1 0 0 1 159.8 715.0 Tm
+(Williamstown, NJ  |  Open to Remote  |  etiendem.blessedray@gmail.com) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F1 9 Tf
+1 0 0 1 216.2 703.0 Tm
+(linkedin.com/in/etiendem-ebesoh-3b4299237) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 681.0 Tm
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 677.0 m 562 677.0 l S
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 656.5 Tm
+(Results-driven Senior DevOps / Site Reliability Engineer with 7+ years of experience building and scaling cloud) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 644.0 Tm
+(infrastructure, CI/CD pipelines, and platform reliability for enterprise Java applications. Deep expertise in multi-module) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 631.5 Tm
+(Maven reactor builds, release automation, and containerized deployments on AWS. Recently focused on Generative AI) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 619.0 Tm
+(on AWS - designing CI/CD for rapid model iteration, optimizing Kubernetes clusters for AI/ML workloads, and building) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 606.5 Tm
+(observability systems that bring clarity to complex distributed services. Partners closely with development and ML teams) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 50.0 594.0 Tm
+(to drive measurable gains in scalability, reliability, and cloud cost efficiency.) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 574.0 Tm
+(CORE SKILLS) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 570.0 m 562 570.0 l S
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 549.0 Tm
+(Cloud Platforms:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 122.9 549.0 Tm
+(AWS \(EC2, S3, IAM, ELB, CloudWatch, Lambda, API Gateway, Amazon Bedrock\)) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 534.0 Tm
+(CI/CD & DevOps:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 127.1 534.0 Tm
+(Jenkins, GitHub Actions, ArgoCD, Git, GitHub, Bitbucket, Maven, Gradle, Ant) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 519.0 Tm
+(Infrastructure as Code:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 149.3 519.0 Tm
+(Terraform) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 504.0 Tm
+(Containers & Orchestration:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 169.9 504.0 Tm
+(Docker, Docker Swarm, Kubernetes) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 489.0 Tm
+(Scripting & Automation:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 151.9 489.0 Tm
+(Python, Bash, Shell scripting) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 474.0 Tm
+(Monitoring & Observability:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 166.1 474.0 Tm
+(Prometheus, Grafana, AWS CloudWatch, New Relic, Splunk) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 459.0 Tm
+(Artifact Repositories:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 140.3 459.0 Tm
+(Nexus, JFrog Artifactory) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 444.0 Tm
+(Build & Release:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 122.9 444.0 Tm
+(Multi-module Maven / Parent POMs, WiX Toolset, InstallShield, MSI packaging, SignTool code-signing) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 429.0 Tm
+(Operating Systems:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 136.1 429.0 Tm
+(Linux, Unix, RHEL, Windows) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 414.0 Tm
+(Security:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 89.6 414.0 Tm
+(Tenable Nessus, Splunk, vulnerability management, SOC analysis) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 399.0 Tm
+(AI / ML:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 85.4 399.0 Tm
+(Generative AI, Foundation Models, RAG, LangChain, MLOps, Prompt Engineering) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 384.0 Tm
+(Collaboration:) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 111.2 384.0 Tm
+(Jira, ServiceNow, Agile, Scrum) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 366.0 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 362.0 m 562 362.0 l S
+0 0 0 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 50.0 340.0 Tm
+(Site Reliability Engineer - Dominion Systems) Tj
+ET
+0 0 0 rg
+BT
+/F3 8.5 Tf
+1 0 0 1 50.0 328.0 Tm
+(Irving, TX  -  Dec 2025 - Present) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 311.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 311.0 Tm
+(Managed multi-module Maven reactor builds using Parent POMs, ensuring correct dependency resolution, build) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 298.0 Tm
+(sequencing, and version consistency across enterprise Java applications.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 283.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 283.0 Tm
+(Optimized Maven build performance by tuning inter-module dependencies, shared libraries, plugin configurations, and) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 270.0 Tm
+(repository artifacts, reducing build failures and improving release reliability.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 255.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 255.0 Tm
+(Designed and maintained GitHub Actions workflows for automated build, test, artifact publishing, and) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 242.0 Tm
+(multi-environment deployment; migrated selected Jenkins jobs to GitHub Actions to improve maintainability and repo) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 229.0 Tm
+(integration.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 214.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 214.0 Tm
+(Developed reusable GitHub Actions workflows for build validation, dependency caching, artifact publishing, and) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 201.0 Tm
+(automated releases.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 186.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 186.0 Tm
+(Automated Windows executable and MSI code-signing \(SignTool + enterprise certificates\) directly within Jenkins) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 173.0 Tm
+(release pipelines, ensuring signed binaries met enterprise security standards before deployment.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 158.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 158.0 Tm
+(Implemented monitoring and alerting with Prometheus, Grafana, and CloudWatch, improving incident detection speed) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 145.0 Tm
+(and system availability.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 130.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 130.0 Tm
+(Automated infrastructure and operational tasks with Python and Bash, reducing manual effort and human error.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 115.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 115.0 Tm
+(Led incident response and root cause analysis for production outages, driving fixes that prevented recurrence.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 100.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 100.0 Tm
+(Partnered with development teams to embed reliability practices into the software development lifecycle.) Tj
+ET
+0 0 0 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 50.0 80.0 Tm
+(DevOps Build & Release Engineer \(Contract\) - Apex Health Care) Tj
+ET
+0 0 0 rg
+BT
+/F3 8.5 Tf
+1 0 0 1 50.0 68.0 Tm
+(Lanham, MD  -  Feb 2024 - Dec 2025) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 51.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 51.0 Tm
+(Managed Git repositories, including branching, tagging, and pull request workflows, to support collaborative) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Length 6888 >>
+stream
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 737.0 Tm
+(development.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 722.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 722.0 Tm
+(Built and maintained Windows MSI installer packages using WiX Toolset / InstallShield, ensuring consistent) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 709.0 Tm
+(packaging of application binaries and deployment artifacts across environments.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 694.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 694.0 Tm
+(Maintained bundled installer definitions and validated installer dependencies for enterprise software releases.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 679.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 679.0 Tm
+(Maintained Jenkins CI/CD pipelines for consistent automated builds and deployments.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 664.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 664.0 Tm
+(Automated build and deployment processes using Maven, Ant, and shell scripting.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 649.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 649.0 Tm
+(Managed artifact repositories with Nexus to control software package versions.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 634.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 634.0 Tm
+(Troubleshot build and deployment failures to improve release stability and coordinated releases across development,) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 621.0 Tm
+(testing, and production environments.) Tj
+ET
+0 0 0 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 50.0 601.0 Tm
+(DevOps Release Engineer - AssureCare LLC) Tj
+ET
+0 0 0 rg
+BT
+/F3 8.5 Tf
+1 0 0 1 50.0 589.0 Tm
+(Cincinnati, OH  -  Oct 2021 - Nov 2023) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 572.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 572.0 Tm
+(Configured Jenkins pipelines to automate application build and deployment processes.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 557.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 557.0 Tm
+(Administered Git repositories and enforced source control best practices.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 542.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 542.0 Tm
+(Built application artifacts with Maven, generating WAR files for deployment, and configured Apache Tomcat instances) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 529.0 Tm
+(for application hosting.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 514.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 514.0 Tm
+(Supported monorepo build automation - managing shared dependencies, module versioning, and incremental build) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 501.0 Tm
+(strategies to reduce overall CI execution time.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 486.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 486.0 Tm
+(Collaborated with development teams to maintain dependency graphs and optimize selective module builds via) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 473.0 Tm
+(Maven multi-module architecture.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 458.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 458.0 Tm
+(Analyzed system logs and performed post-deployment smoke testing to ensure application stability.) Tj
+ET
+0 0 0 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 50.0 438.0 Tm
+(Site Reliability / DevOps Engineer - Dominion Systems) Tj
+ET
+0 0 0 rg
+BT
+/F3 8.5 Tf
+1 0 0 1 50.0 426.0 Tm
+(Irving, TX  -  Apr 2019 - Dec 2020) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 409.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 409.0 Tm
+(Automated operational tasks to improve system reliability and operational efficiency.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 394.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 394.0 Tm
+(Supported on-call operations and resolved infrastructure incidents.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 379.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 379.0 Tm
+(Implemented DevOps practices that improved release consistency and automation.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 364.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 364.0 Tm
+(Administered Linux users/groups, file systems, and package management.) Tj
+ET
+0 0 0 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 50.0 344.0 Tm
+(Vulnerability Analyst \(Part-Time\) - Morfaw Tax Solutions) Tj
+ET
+0 0 0 rg
+BT
+/F3 8.5 Tf
+1 0 0 1 50.0 332.0 Tm
+(Bowie, MD  -  Feb 2019 - Jul 2020) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 315.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 315.0 Tm
+(Performed vulnerability assessments using Nessus and network scanning tools.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 300.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 300.0 Tm
+(Analyzed results and partnered with IT teams to remediate risks.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 285.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 285.0 Tm
+(Maintained security documentation, including Plans of Action and Milestones \(POA&M\).) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 270.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 270.0 Tm
+(Ensured compliance with CIS benchmark security configurations and performed monitoring with Splunk.) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 248.0 Tm
+(CERTIFICATIONS) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 244.0 m 562 244.0 l S
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 223.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 223.0 Tm
+(CompTIA Security+) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 208.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 208.0 Tm
+(AWS Certified Solutions Architect) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 193.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 193.0 Tm
+(AWS Certified DevOps Engineer - Professional) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 178.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 178.0 Tm
+(Microsoft Azure DevOps Certification) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 163.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 163.0 Tm
+(SOC Analytics) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 145.0 Tm
+(TRAINING & PROFESSIONAL DEVELOPMENT) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 141.0 m 562 141.0 l S
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 120.0 Tm
+(Generative AI on AWS \(Amazon Bedrock, RAG & LangChain\) - 2026) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 104.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 104.0 Tm
+(Fundamentals of AI, Machine Learning, and Artificial Neural Networks.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 89.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 89.0 Tm
+(How Generative AI works, with a deep dive into Foundation Models.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 74.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 74.0 Tm
+(Amazon Bedrock: console walkthrough, architecture, pricing, and inference parameters.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 59.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 59.0 Tm
+(AWS Lambda and API Gateway refresher; Python basics refresher.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 1560 >>
+stream
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 737.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 737.0 Tm
+(Project - GenAI Equipment SME Assistant: built a proof-of-concept through to production.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 722.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 722.0 Tm
+(Project - Serverless Agentic RAG E-Learning App: built with Amazon Bedrock.) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 707.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 707.0 Tm
+(Project - FleetMate Application: built using AWS Kiro, an agentic AI-powered IDE.) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 690.0 Tm
+(Cyber Security & SOC Analysis - 2026) Tj
+ET
+0 0 0 rg
+BT
+/F2 9.5 Tf
+1 0 0 1 50.0 672.0 Tm
+(MLOps and ML Projects - 2025 \(In Progress\)) Tj
+ET
+0.18 0.33 0.59 rg
+BT
+/F2 11.5 Tf
+1 0 0 1 50.0 651.0 Tm
+(EDUCATION) Tj
+ET
+0.18 0.33 0.59 RG
+0.8 w
+50 647.0 m 562 647.0 l S
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 626.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 626.0 Tm
+(B.S., Computer Science - Landmark Metropolitan University, 2017) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 611.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 611.0 Tm
+(B.S., Sociology & Anthropology - University of Buea, 2013) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 596.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 596.0 Tm
+(Data Analytics & Visualization with Tableau - UC Davis, 2022) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 54.0 581.0 Tm
+(-) Tj
+ET
+0 0 0 rg
+BT
+/F1 9.5 Tf
+1 0 0 1 66.0 581.0 Tm
+(Structured Query Language \(SQL\) - University of Michigan, 2022) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Pages /Kids [8 0 R 9 0 R 10 0 R] /Count 3 >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000232 00000 n 
+0000007442 00000 n 
+0000014382 00000 n 
+0000015994 00000 n 
+0000016064 00000 n 
+0000016210 00000 n 
+0000016356 00000 n 
+0000016503 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+16553
+%%EOF
